@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Chart Grid -->
+    <group android:name="chart_grid">
+        <path
+            android:strokeColor="#CCCCCC"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:pathData="M4,4 L4,20 M4,20 L21,20" />
+    </group>
+
+    <!-- SHADOW (now adjustable) -->
+    <group
+        android:name="shadow_group"
+        android:translateX="0.75"
+        android:translateY="-0.75">
+
+        <path
+            android:fillColor="#12A54A"
+            android:fillAlpha="0.25"
+            android:pathData="M4,20 L4,15 L8,17 L12,12 L16,14 L20,8 L20,20 Z" />
+    </group>
+
+    <!-- LINE + POINTS -->
+    <group android:name="chart_line_group"
+        android:translateY="-1">
+
+        <!-- Trend Line -->
+        <path
+            android:strokeColor="#12A54A"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M4,15 L8,17 L12,12 L16,14 L20,8" />
+
+        <!-- Data Points -->
+        <group android:name="data_points">
+
+            <path
+                android:fillColor="#12A54A"
+                android:pathData="M5.5,15 A1.5,1.5 0 1,1 2.5,15 A1.5,1.5 0 1,1 5.5,15" />
+
+            <path
+                android:fillColor="#12A54A"
+                android:pathData="M9.5,17 A1.5,1.5 0 1,1 6.5,17 A1.5,1.5 0 1,1 9.5,17" />
+
+            <path
+                android:fillColor="#12A54A"
+                android:pathData="M13.5,12 A1.5,1.5 0 1,1 10.5,12 A1.5,1.5 0 1,1 13.5,12" />
+
+            <path
+                android:fillColor="#12A54A"
+                android:pathData="M17.5,14 A1.5,1.5 0 1,1 14.5,14 A1.5,1.5 0 1,1 17.5,14" />
+
+            <path
+                android:fillColor="#12A54A"
+                android:pathData="M21.5,8 A1.5,1.5 0 1,1 18.5,8 A1.5,1.5 0 1,1 21.5,8" />
+
+        </group>
+    </group>
+
+</vector>

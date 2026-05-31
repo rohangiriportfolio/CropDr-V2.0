@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- PILL GROUP: Rotated diagonally -->
+    <group
+        android:name="pill_capsule"
+        android:pivotX="10.5"
+        android:pivotY="12"
+        android:rotation="-45"
+        android:translateX="1.5"
+        android:translateY="0"
+        android:scaleX="1.4"
+        android:scaleY="1.4">
+
+        <!-- Pill Capsule: Left Half (Solid) -->
+        <path
+            android:fillColor="#12A54A"
+            android:pathData="M11,8 L6,8 C4.34,8 3,9.34 3,11 L3,13 C3,14.66 4.34,16 6,16 L11,16 L11,8 Z" />
+
+        <!-- Pill Capsule: Right Half (Translucent) -->
+        <path
+            android:fillColor="#12A54A"
+            android:fillAlpha="0.3"
+            android:pathData="M13,8 L15,8 C16.66,8 18,9.34 18,11 L18,13 C18,14.66 16.66,16 15,16 L13,16 L13,8 Z" />
+    </group>
+
+</vector>

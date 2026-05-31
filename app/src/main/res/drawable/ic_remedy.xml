@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <path
+        android:fillColor="#12A54A"
+        android:pathData="
+            M15,0.5H9V1.5H15V0.5Z
+            M16,2.5H8V3.5H8.5V7C8.5,8.5 8,9.5 6.5,10.5C5.5,11.2 4,12 4,13.5V23C4,23.5 4.5,24 5,24H19C19.5,24 20,23.5 20,23V13.5C20,12 18.5,11.2 17.5,10.5C16,9.5 15.5,8.5 15.5,7V3.5H16V2.5ZM19,22.5H5V13.5C5,12.5 5.8,11.8 7,11C8.5,10 9.5,8.5 9.5,7V3.5H14.5V7C14.5,8.5 15.5,10 17,11C18.2,11.8 19,12.5 19,13.5V22.5Z" />
+    <group
+        android:pivotX="0"
+        android:pivotY="0"
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="6"
+        android:translateY="10.5">
+        <!-- Leaf vein -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:strokeColor="#12A54A"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+
+        <!-- Leaf vein -->
+
+        <path
+            android:fillColor="@android:color/transparent"
+            android:strokeColor="#12A54A"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M1.5 21 C8 20 8 16 6 18" />
+
+
+
+    </group>
+</vector>
